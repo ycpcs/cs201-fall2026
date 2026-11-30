@@ -144,8 +144,8 @@ courseInfo.classPeriods = [
 // The following is for the college-scheduled final exam.
 // It is not used if final is on last day of class"
 courseInfo.finalExamDates = [
-		new FinalExamDay("101", new Date("12/14/2026 12:30:00 - 14:30:00")),
-		new FinalExamDay("102", new Date("12/14/2026 14:45:00 - 16:45:00")),
+		new FinalExamDay("101", new Date("12/14/2026 12:30:00")),
+		new FinalExamDay("102", new Date("12/14/2026 14:45:00")),
 //		new FinalExamDay("103", new Date("05/10/2022 12:45:00")),
 //		new FinalExamDay("104", new Date("12/13/2019 15:00:00"))
 ];
