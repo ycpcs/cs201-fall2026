@@ -24,7 +24,7 @@ This page links to practice exams.
 [Proof by Induction Practice](proof_by_induction.pdf)
 > [Solution (proof by induction)](sol_proof_by_induction.pdf)
 
-[Additional Programming Practice](CS201_F26_Practice_Question.pdf), [Programming zipfile](CS101_Practice.zip)
+[Additional Programming Practice](CS201_F26_Practice_Questions.pdf), [Programming zipfile](CS201_Practice.zip)
 > Solution is coming soon...
 
 
