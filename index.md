@@ -59,6 +59,7 @@ Welcome to the website for CS 201, Fundamentals of Computer Science II, at York 
 * **Nov 16** &mdash; [Assignment 4 Milestone 1](assign/assign04.html) is due.
 * **Dec 1** &mdash; [Assignment 4 Milestone 2](assign/assign04.html) is due.
 * **Dec 2** &mdash; **Exam 3**
+* **Dec 14, 12:30 - 2:30 PM** &mdash; **Final Exam (OPTIONAL)**
 
 <!--
 * **Updated - Sep 6** &mdash; [Assignment 1 Milestone 1](assign/assign01.html) is due.
